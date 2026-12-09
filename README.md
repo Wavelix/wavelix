@@ -1,7 +1,7 @@
 ### 👋Hi, this is Wavelix.
 
-- Master's Student in Control Science and Engineering @[AiM](https://sdim.sustech.edu.cn/), [SUSTech](https://www.sustech.edu.cn/en/)
-- B.Eng. in Automation @[AiM](https://sdim.sustech.edu.cn/), [SUSTech](https://www.sustech.edu.cn/en/)
+- Master's Student in Control Science and Engineering @[AiM](https://aim.sustech.edu.cn/), [SUSTech](https://www.sustech.edu.cn)
+- B.Eng. in Automation @[AiM](https://aim.sustech.edu.cn/), [SUSTech](https://www.sustech.edu.cn)
 
 ![My Skills](https://skills.syvixor.com/api/icons?i=python,matlab,java,cpp,pypi,anaconda,pytorch,jupyter,ros,raspberrypi,ubuntu,zshell,ghostty,homebrew,podman,docker,git,neovim,vscode,pycharm,intellijidea,androidstudio,notion,latex,typst,claudecode,codex,deepseek,antigravity,tailscale&perline=10&radius=40)
 
